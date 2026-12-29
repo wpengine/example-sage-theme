@@ -40,7 +40,7 @@
   },
   "require": {
     "php": ">=8.1",
-    "roots/acorn": "^4.3"
+    "roots/acorn": "^6.4"
   },
   "require-dev": {
     "laravel/pint": "^1.13"
