@@ -13,10 +13,10 @@ jobs:
     steps:
 
       - name: Check out the git repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 20
           cache: 'yarn'
@@ -44,7 +44,7 @@ jobs:
         run: rm -rf wp-content/themes/${{ secrets.THEME_NAME }}/node_modules
 
       - name: Deploy to WPE
-        uses: wpengine/github-action-wpe-site-deploy@v3
+        uses: wpengine/github-action-wpe-site-deploy@v4
         with:
           SCRIPT: post-deploy.sh
           WPE_ENV: ${{ secrets.PROD_ENVIRONMENT }}
@@ -55,10 +55,10 @@ jobs:
     steps:
 
       - name: Check out the git repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Composer cache
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: ~/.composer/cache
           key: ${{ runner.os }}-composer-${{ hashFiles('**/composer.lock') }}
@@ -74,7 +74,7 @@ jobs:
           composer install --prefer-dist --no-scripts --no-interaction --optimize-autoloader
 
       - name: Deploy to wpengine.com
-        uses: wpengine/github-action-wpe-site-deploy@v3
+        uses: wpengine/github-action-wpe-site-deploy@v4
         with:
           SCRIPT: post-deploy.sh
           WPE_ENV: ${{ secrets.PROD_ENVIRONMENT }}
