@@ -1,3 +1,11 @@
 * @wpengine/webstack
 
 #jira:CA is where issues related to this repository should be ticketed
+
+# Dependency files: both the bot and the team are code owners for these paths
+/wp-content/themes/your-roots-theme-name-here/package.json @pe-platform-webstack @wpengine/webstack
+/wp-content/themes/your-roots-theme-name-here/yarn.lock @pe-platform-webstack @wpengine/webstack
+/wp-content/themes/your-roots-theme-name-here/composer.json @pe-platform-webstack @wpengine/webstack
+/wp-content/themes/your-roots-theme-name-here/composer.lock @pe-platform-webstack @wpengine/webstack
+/.github/workflows/*.yml @pe-platform-webstack @wpengine/webstack
+/.github/workflows/*.yaml @pe-platform-webstack @wpengine/webstack
