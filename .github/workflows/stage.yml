@@ -44,7 +44,7 @@ jobs:
         run: rm -rf wp-content/themes/${{ secrets.THEME_NAME }}/node_modules
 
       - name: Deploy to WPE
-        uses: wpengine/github-action-wpe-site-deploy@v3
+        uses: wpengine/github-action-wpe-site-deploy@v4
         with:
           SCRIPT: post-deploy.sh
           WPE_ENV: ${{ secrets.STG_ENVIRONMENT }}
@@ -74,7 +74,7 @@ jobs:
           composer install --prefer-dist --no-scripts --no-interaction --optimize-autoloader
 
       - name: Deploy to wpengine.com
-        uses: wpengine/github-action-wpe-site-deploy@v3
+        uses: wpengine/github-action-wpe-site-deploy@v4
         with:
           SCRIPT: post-deploy.sh
           WPE_ENV: ${{ secrets.STG_ENVIRONMENT }}
